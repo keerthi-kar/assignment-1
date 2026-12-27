@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    background-color: brown;
+    color: aliceblue;
+    height: 80px;
+}
+h2{
+padding: 15px;
+margin-left: 20px;
+font-weight: bold;
+font-size: 30px;
+}
+nav{
+    margin-top: 20px;    
+}
+nav a{
+    text-decoration: none;
+    padding: 30px;
+    color: aliceblue;
+    font-weight: bold;
+    font-size: 20px;    
+}
+.container{
+    display: flex;
+    justify-content: space-around;  
+}
+.item{
+    border:6px solid rgb(55, 51, 39);
+    width:300px;
+    height: 380px;
+    background-color: rgb(214, 164, 15);   
+}
+.text{
+  
+   font-weight: bold;
+   text-decoration: none;
+   color: black;
+   text-align: center;
+}
+h1{
+    margin: 30px;
+    font-size: 30px;
+}
+.about p{
+    margin: 30px;
+    padding-left: 40px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px
+}
+.contact p{
+   margin-left: 80px;
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   font-size: 20px;
+}
+footer{
+    background-color: black;
+    color: aliceblue;
+    height: 40px;
+    text-align: center;
+    padding-top: 15px;
+    margin-top: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    font-size: 15px;
+}
